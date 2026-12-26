@@ -16,6 +16,16 @@ I enjoy building secure, responsive, and scalable applications, from user interf
 
 ## 🚀 Featured Projects
 
+### TracePoint
+Full-stack endpoint monitoring and incident management platform built with **Next.js, TypeScript, MongoDB, Mongoose, and Auth.js**.
+
+- Developed automated endpoint monitoring, response time tracking, and uptime analytics.
+- Designed independent background workers for incident detection, automatic recovery, and email notifications.
+- Implemented persistent notification queues, exponential backoff, atomic job claiming, and idempotent email delivery.
+- Implemented authentication, authorization, SSRF protection, and secure data handling.
+- Validated system reliability through 822 passing unit and integration tests.
+- Deployed the web application on Vercel, background workers on Railway, and the database on MongoDB Atlas.
+
 ### Career Brain
 Full-stack career intelligence platform built with **Next.js, React, Supabase, and PostgreSQL**.
 
