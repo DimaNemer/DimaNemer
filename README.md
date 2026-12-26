@@ -8,10 +8,11 @@ I enjoy building secure, responsive, and scalable applications, from user interf
 
 ## 💻 Tech Stack
 
-**Frontend:** React • Next.js • HTML5 • CSS3 • SCSS • Tailwind CSS  
-**Backend & Databases:** Supabase • PostgreSQL • MongoDB • REST APIs  
-**Languages:** JavaScript • Java • SQL • TypeScript  
-**Tools:** Git • GitHub • Vercel • Postman • Swagger/OpenAPI  
+**Languages:** TypeScript • JavaScript • SQL • HTML • CSS
+**Frameworks & Libraries:** React • Next.js • Node.js • Express.js • Tailwind CSS
+**Databases & ORM:** PostgreSQL • MongoDB • Supabase • Neon • Drizzle ORM • Mongoose
+**Engineering:** REST APIs • OAuth • RLS • SSR • Caching • Background Workers • Unit & Integration Testing • CI/CD
+**Developer Tools:** Git • GitHub • Docker • Postman • Vitest • Claude Code • MCP • Vercel • Railway
 **Practices:** Agile/Scrum • Code Review • Authentication & Authorization • Secure Development
 
 ## 🚀 Featured Projects
